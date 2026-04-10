@@ -17,6 +17,32 @@ This skill helps a PM:
 - combine PM-supplied internal notes with current public evidence
 - return a concise decision brief instead of a generic long-form market report
 
+## Webex-Specific Mode
+
+This repository now includes a Webex-aware workflow for Cisco comparisons.
+
+When Cisco or Webex is in scope, the skill is designed to:
+
+- establish the current Webex baseline first from official Webex sources
+- distinguish end-user workflow from admin enablement, SKU gating, and language or recording dependencies
+- compare competitors against current Webex reality rather than a stale product impression
+- translate findings into implications for Cisco and Webex specifically
+
+See [`references/webex-context.md`](./references/webex-context.md).
+
+## Gartner And Analyst Context
+
+The skill can also use supplied Gartner or other analyst material, but only as market framing.
+
+That means the skill will:
+
+- use analyst reports to understand category definitions, vendor sets, and buying criteria
+- keep current product evidence anchored in official docs and product sources
+- avoid reproducing proprietary analyst content beyond brief paraphrases
+- call out the report date so the user can judge staleness risk
+
+See [`references/gartner-context.md`](./references/gartner-context.md).
+
 ## Default Output
 
 The default deliverable is a compact decision brief with:
@@ -26,7 +52,7 @@ The default deliverable is a compact decision brief with:
 - key evidence with dates
 - convergence and table stakes
 - notable divergence
-- implications for Cisco
+- implications for Cisco or Webex
 - open questions and confidence
 
 See [`references/output-template.md`](./references/output-template.md).
@@ -38,13 +64,14 @@ Use the skill when you want help with prompts like:
 - "Analyze how competitors handle AI-assisted meeting summaries for enterprise buyers."
 - "Compare our idea to the market and tell me what looks table stakes versus differentiated."
 - "Use $competitor-analysis-skill with these internal notes and competitor names to create a concise decision brief."
+- "Compare Webex Contact Center AI features to Genesys and NICE using the attached Gartner report."
 
 The skill works best when the prompt includes:
 
 - the specific product problem or workflow
 - target user, segment, or buyer when known
 - named competitors, if you already have a set in mind
-- any internal battlecards, notes, decks, or hypotheses you want considered
+- any internal battlecards, notes, decks, Gartner studies, or hypotheses you want considered
 
 ## Research Rules
 
@@ -55,11 +82,14 @@ The skill is intentionally opinionated about evidence quality:
 - separate facts from inference
 - do not imply hidden internal access
 - call out missing evidence instead of guessing
+- anchor Cisco comparisons in current Webex evidence when relevant
 
 See:
 
 - [`references/source-rules.md`](./references/source-rules.md)
 - [`references/analysis-lens.md`](./references/analysis-lens.md)
+- [`references/webex-context.md`](./references/webex-context.md)
+- [`references/gartner-context.md`](./references/gartner-context.md)
 
 ## Repository Structure
 
@@ -71,8 +101,10 @@ See:
 │   └── openai.yaml
 └── references/
     ├── analysis-lens.md
+    ├── gartner-context.md
     ├── output-template.md
-    └── source-rules.md
+    ├── source-rules.md
+    └── webex-context.md
 ```
 
 ## Installation Notes
