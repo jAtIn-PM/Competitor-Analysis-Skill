@@ -1,0 +1,4 @@
+interface:
+  display_name: "Competitor-Analysis-Skill"
+  short_description: "Analyze competitors for product decisions"
+  default_prompt: "Use $competitor-analysis-skill to assess how competitors solve this product problem and what that implies for Cisco."

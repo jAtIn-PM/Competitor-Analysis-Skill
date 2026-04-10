@@ -1,0 +1,94 @@
+---
+name: competitor-analysis-skill
+description: "Analyze competitors, adjacent products, and market patterns to help product managers understand how similar problems are already solved, where solutions converge, what appears to be table stakes, and what that implies for Cisco. Use when asked to analyze competitors, compare an idea to the market, identify table stakes, understand how others solve a problem, assess convergence or differentiation, or turn internal battlecards, notes, and public research into a concise decision brief."
+---
+
+# Competitor-Analysis-Skill
+
+Use this skill to sharpen product judgment about a market problem, not to outsource strategy. The goal is to produce a concise, evidence-backed view of how comparable problems are being solved and what that means for Cisco's options.
+
+## Quick Start
+
+1. Constrain the question before researching. Lock the product/problem area, user or buyer, target segment, region, and any named competitors if the request already implies them.
+2. Inventory the evidence the PM actually supplied. Call out internal artifacts in hand and identify what is still missing.
+3. Gather current public evidence with primary sources first. Prefer official product pages, docs, pricing pages, release notes, and announcements.
+4. Synthesize into PM judgment. Highlight convergence, table stakes, divergence, and implications for Cisco.
+5. Return the default decision brief from `references/output-template.md`.
+
+## Workflow
+
+## 1. Frame the Question
+
+Reduce scope before expanding it.
+
+- Identify the exact problem to compare, not the entire product category.
+- Capture the operating context: target persona, segment, deployment model, geography, and buying motion if relevant.
+- Use the competitors named by the user when available.
+- If the request is underspecified, ask only the minimum clarifying questions needed to avoid researching the wrong market.
+- Default to 3-5 competitors if no list is provided.
+
+## 2. Inventory Available Evidence
+
+Start with what the PM already knows.
+
+- List the internal artifacts provided in the thread, such as battlecards, notes, decks, strategy docs, or customer anecdotes.
+- State clearly what those artifacts can and cannot support.
+- Treat internal material as input, not as automatically verified truth.
+- Do not imply access to internal systems, hidden documents, or prior company knowledge that was not explicitly provided.
+
+Read `references/source-rules.md` before using any evidence.
+
+## 3. Research Public Evidence
+
+Build the external view carefully.
+
+- Prefer primary sources in this order: official product pages, documentation, pricing pages, release notes, blogs, demos, and recorded events.
+- Use secondary sources only when primary evidence is unavailable or to triangulate positioning and market narrative.
+- Record concrete dates for evidence that may have changed recently.
+- Keep notes at the level of observable product behavior, packaging, pricing signals, positioning, and workflow shape.
+- Avoid padding the brief with stale facts or broad company background.
+
+## 4. Analyze the Market Pattern
+
+Use the evidence to reduce ambiguity, not to create a generic market report.
+
+- Identify where solutions converge. This is the fastest path to table stakes.
+- Identify where solutions diverge. Distinguish between true differentiation, segment-specific adaptation, and inconsistent execution.
+- Compare what appears productized versus what appears to require services, customization, or enterprise effort.
+- Separate facts from inference. Make it explicit when you are interpreting a pattern rather than citing a feature.
+- Translate findings into implications for Cisco: what looks necessary, what appears optional, where Cisco may have leverage, and which questions remain open.
+
+Read `references/analysis-lens.md` during synthesis.
+
+## 5. Return the Decision Brief
+
+Use the default structure in `references/output-template.md`.
+
+The final answer should:
+
+- Stay concise and PM-facing.
+- Include dates for current public evidence.
+- Distinguish facts, inference, and recommendations.
+- Call out confidence level and missing evidence.
+- Include one compact comparison table when it helps the reader scan quickly.
+- Avoid turning into a battlecard unless the user explicitly asks for one.
+
+## Quality Rules
+
+- Prefer precision over coverage. A smaller, grounded brief is better than a broad but weak report.
+- Never present an unsupported claim as settled fact.
+- Never imply Cisco should copy a competitor without explaining why the pattern matters.
+- When evidence is mixed or thin, say so plainly.
+- If the public picture is fast-moving, note the exact dates used and the risk that the market has moved since then.
+
+## Reference Map
+
+- Read `references/source-rules.md` before evaluating evidence quality or mixing internal and public inputs.
+- Read `references/analysis-lens.md` when comparing market patterns and translating them into Cisco implications.
+- Read `references/output-template.md` before drafting the final answer so the shape stays consistent.
+
+## Typical Requests
+
+- "Use $competitor-analysis-skill to understand how competitors handle AI-assisted meeting summaries for enterprise buyers."
+- "Compare our idea to the market and tell me what looks table stakes versus differentiated."
+- "I have internal notes plus a few competitor names. Turn that into a concise decision brief for Cisco."

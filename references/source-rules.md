@@ -1,0 +1,47 @@
+# Source Rules
+
+Use this file to keep the analysis evidence-led and honest about what is known.
+
+## Evidence hierarchy
+
+Prefer sources in this order:
+
+1. Official product pages, product documentation, pricing pages, release notes, and company announcements.
+2. Official demos, recorded events, and first-party videos that show product behavior.
+3. Reputable analyst or press coverage used to triangulate positioning or timing.
+4. User reviews, forum discussions, or sales anecdotes used only as weak signals unless corroborated elsewhere.
+
+## Internal material
+
+- Treat battlecards, notes, decks, and internal writeups as high-value context, but not as automatically current.
+- Use internal material to sharpen what to look for and to surface hypotheses.
+- If internal material conflicts with current public evidence, say so explicitly.
+- Never imply access to internal systems or hidden repositories that were not provided in the thread.
+
+## Recency rules
+
+- Competitive information changes quickly. Include concrete dates for any public claim that depends on current packaging, pricing, feature availability, or positioning.
+- Prefer the most current source available.
+- When using an older source because nothing newer exists, say that directly.
+
+## Sourcing discipline
+
+- Keep a clear line between observed facts and inferred conclusions.
+- Use multiple sources only when they materially improve confidence.
+- Do not overload the output with citations. Surface the most decision-relevant evidence.
+- When evidence is weak, say "evidence is limited" instead of filling gaps with generic market assumptions.
+
+## What good evidence looks like
+
+- A product page that shows how the workflow is framed.
+- A pricing page that reveals packaging and segmentation.
+- A release note or announcement that dates feature availability.
+- A demo or screenshot that confirms actual UX shape.
+- A help center article that clarifies what is self-serve versus admin-configured.
+
+## What weak evidence looks like
+
+- Generic SEO listicles.
+- Undated summaries with no links to primary sources.
+- Old screenshots without provenance.
+- Unsupported claims copied from internal notes into the final answer as if verified.
