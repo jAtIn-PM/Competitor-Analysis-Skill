@@ -22,11 +22,26 @@ Use these questions to turn research into PM judgment for Cisco.
 - Does the offer appear enterprise-ready or best suited to smaller teams?
 - What signs show maturity: controls, auditability, scale, policy, analytics, or admin workflows?
 
+## Webex lens when Cisco is focal
+
+- Which Webex workload is actually in play: Meetings, Messaging, Calling, Contact Center, AI Agent, Devices, Control Hub, or a cross-suite workflow?
+- Is the capability native in the end-user experience, controlled in Control Hub, dependent on recordings or transcripts, or gated by SKU, language, queue, or agent profile?
+- Does Webex solve this with suite integration, contact center workflow design, telephony context, device context, or knowledge-base-backed AI?
+- What enterprise signals matter most here: admin scope, policy controls, auditability, routing or handoff continuity, device estate support, or CRM adjacency?
+- Where does Webex have a plausible right to win because of installed base, enterprise governance, cross-workload integration, or customer-experience depth?
+
 ## Packaging and monetization
 
 - Is the capability table stakes in the base product, an upsell, or a bundle driver?
 - What does pricing or packaging signal about the target segment and strategic importance?
 - Does the competitor use the feature for differentiation, expansion, or retention?
+
+## Analyst lens when Gartner material is provided
+
+- What market category is Gartner actually evaluating, and does it match the user's real battlefield?
+- Which category requirements or cautions from the analyst material meaningfully change the comparison?
+- Does the analyst framing suggest CRM convergence, AI self-service pressure, or buying-committee criteria that should change the competitor set?
+- Which conclusions come from observed product evidence, and which are informed by analyst interpretation?
 
 ## Convergence and divergence
 

@@ -7,13 +7,17 @@ description: "Analyze competitors, adjacent products, and market patterns to hel
 
 Use this skill to sharpen product judgment about a market problem, not to outsource strategy. The goal is to produce a concise, evidence-backed view of how comparable problems are being solved and what that means for Cisco's options.
 
+When Cisco or Webex is part of the comparison, establish the current Webex baseline first and use that as the anchor before judging competitors.
+
 ## Quick Start
 
 1. Constrain the question before researching. Lock the product/problem area, user or buyer, target segment, region, and any named competitors if the request already implies them.
-2. Inventory the evidence the PM actually supplied. Call out internal artifacts in hand and identify what is still missing.
-3. Gather current public evidence with primary sources first. Prefer official product pages, docs, pricing pages, release notes, and announcements.
-4. Synthesize into PM judgment. Highlight convergence, table stakes, divergence, and implications for Cisco.
-5. Return the default decision brief from `references/output-template.md`.
+2. If Cisco or Webex is in scope, establish the current Webex baseline first using `references/webex-context.md` and current official Webex sources.
+3. Inventory the evidence the PM actually supplied. Call out internal artifacts, analyst reports, and notes in hand and identify what is still missing.
+4. Gather current public evidence with primary sources first. Prefer official product pages, docs, pricing pages, release notes, and announcements.
+5. If the user supplied Gartner or other analyst material, use `references/gartner-context.md` so the analyst framing strengthens judgment without replacing product evidence.
+6. Synthesize into PM judgment. Highlight convergence, table stakes, divergence, and implications for Cisco.
+7. Return the default decision brief from `references/output-template.md`.
 
 ## Workflow
 
@@ -22,6 +26,7 @@ Use this skill to sharpen product judgment about a market problem, not to outsou
 Reduce scope before expanding it.
 
 - Identify the exact problem to compare, not the entire product category.
+- If Webex is in scope, identify the exact Webex workload: Meetings, Messaging, Calling, Contact Center, AI Agent, Devices, Control Hub, or cross-suite workflow.
 - Capture the operating context: target persona, segment, deployment model, geography, and buying motion if relevant.
 - Use the competitors named by the user when available.
 - If the request is underspecified, ask only the minimum clarifying questions needed to avoid researching the wrong market.
@@ -31,7 +36,7 @@ Reduce scope before expanding it.
 
 Start with what the PM already knows.
 
-- List the internal artifacts provided in the thread, such as battlecards, notes, decks, strategy docs, or customer anecdotes.
+- List the internal artifacts provided in the thread, such as battlecards, notes, decks, strategy docs, customer anecdotes, or analyst reports.
 - State clearly what those artifacts can and cannot support.
 - Treat internal material as input, not as automatically verified truth.
 - Do not imply access to internal systems, hidden documents, or prior company knowledge that was not explicitly provided.
@@ -43,6 +48,8 @@ Read `references/source-rules.md` before using any evidence.
 Build the external view carefully.
 
 - Prefer primary sources in this order: official product pages, documentation, pricing pages, release notes, blogs, demos, and recorded events.
+- If Webex or Cisco is in scope, read `references/webex-context.md` before broadening the search so the comparison starts from the current Webex baseline instead of a stale mental model.
+- If the user provided Gartner material, read `references/gartner-context.md` before using it so analyst framing is kept separate from feature verification.
 - Use secondary sources only when primary evidence is unavailable or to triangulate positioning and market narrative.
 - Record concrete dates for evidence that may have changed recently.
 - Keep notes at the level of observable product behavior, packaging, pricing signals, positioning, and workflow shape.
@@ -55,6 +62,8 @@ Use the evidence to reduce ambiguity, not to create a generic market report.
 - Identify where solutions converge. This is the fastest path to table stakes.
 - Identify where solutions diverge. Distinguish between true differentiation, segment-specific adaptation, and inconsistent execution.
 - Compare what appears productized versus what appears to require services, customization, or enterprise effort.
+- When Webex is in scope, compare competitors against the current Webex baseline explicitly: what Webex already does, what is gated by admin controls or SKUs, what is workload-specific, and what still appears weak or missing.
+- When Gartner material is provided, use it to sharpen category framing, vendor set, and buying criteria, but do not let quadrant placement or analyst language override current workflow evidence.
 - Separate facts from inference. Make it explicit when you are interpreting a pattern rather than citing a feature.
 - Translate findings into implications for Cisco: what looks necessary, what appears optional, where Cisco may have leverage, and which questions remain open.
 
@@ -68,6 +77,7 @@ The final answer should:
 
 - Stay concise and PM-facing.
 - Include dates for current public evidence.
+- Include a Webex baseline subsection when Cisco or Webex is in scope.
 - Distinguish facts, inference, and recommendations.
 - Call out confidence level and missing evidence.
 - Include one compact comparison table when it helps the reader scan quickly.
@@ -80,11 +90,15 @@ The final answer should:
 - Never imply Cisco should copy a competitor without explaining why the pattern matters.
 - When evidence is mixed or thin, say so plainly.
 - If the public picture is fast-moving, note the exact dates used and the risk that the market has moved since then.
+- Do not let Gartner placement or analyst labels substitute for current product evidence.
+- Do not reproduce proprietary Gartner content beyond short, necessary paraphrases or a brief excerpt when the user supplied the document and explicitly needs it.
 
 ## Reference Map
 
 - Read `references/source-rules.md` before evaluating evidence quality or mixing internal and public inputs.
 - Read `references/analysis-lens.md` when comparing market patterns and translating them into Cisco implications.
+- Read `references/webex-context.md` whenever Cisco or Webex is part of the comparison.
+- Read `references/gartner-context.md` whenever the user supplied Gartner material or wants analyst framing included.
 - Read `references/output-template.md` before drafting the final answer so the shape stays consistent.
 
 ## Typical Requests
@@ -92,3 +106,5 @@ The final answer should:
 - "Use $competitor-analysis-skill to understand how competitors handle AI-assisted meeting summaries for enterprise buyers."
 - "Compare our idea to the market and tell me what looks table stakes versus differentiated."
 - "I have internal notes plus a few competitor names. Turn that into a concise decision brief for Cisco."
+- "Use $competitor-analysis-skill to compare Webex Contact Center AI Assistant against Genesys, NICE, and Five9."
+- "Anchor this analysis in current Webex help docs and the attached Gartner Magic Quadrant."

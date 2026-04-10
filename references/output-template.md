@@ -15,6 +15,23 @@ State the product problem or workflow being compared in one or two sentences.
 - Competitors reviewed:
 - Internal artifacts used:
 
+### Current Webex baseline
+
+Use this section when Cisco or Webex is in scope.
+
+- Workload in scope:
+- What Webex appears to support today:
+- Important gating or limitations:
+- Sources and dates used:
+
+### Analyst framing used
+
+Use this section only when the user supplied Gartner or other analyst material.
+
+- Report or artifact:
+- Relevant market framing:
+- How it changed the analysis:
+
 ### Key evidence
 
 Summarize the most decision-relevant observations with dates. Prefer 4-8 bullets.
@@ -27,7 +44,7 @@ Explain what multiple competitors appear to do consistently and why that likely 
 
 Explain where competitors differ and whether those differences seem strategic, segment-specific, or execution-related.
 
-### Implications for Cisco
+### Implications for Cisco or Webex
 
 Translate the market pattern into concrete product implications:
 
@@ -47,6 +64,7 @@ Include only when it helps the reader scan quickly.
 
 | Competitor | What is visible today | Signal for PM judgment |
 | --- | --- | --- |
+| Webex | Baseline workflow, constraints, or strengths | Baseline, gap, or leverage |
 | Competitor A | Feature/workflow/packaging summary | Table stake, differentiator, or unclear |
 | Competitor B | Feature/workflow/packaging summary | Table stake, differentiator, or unclear |
 
@@ -54,6 +72,8 @@ Include only when it helps the reader scan quickly.
 
 Question being evaluated: How enterprise collaboration vendors handle AI meeting recap workflows for IT-managed deployments.
 
+Current Webex baseline: As of the cited Help Center pages, Webex supports AI-generated meeting summaries for recorded meetings on the Webex Suite meeting platform, with admin enablement in Control Hub and English-language limitations.
+
 Convergence and table stakes: Multiple vendors now offer automated recap generation, action-item extraction, and sharable summaries directly in the post-meeting flow. This suggests recap creation itself is nearing table stakes for enterprise collaboration buyers rather than a durable differentiator.
 
-Implications for Cisco: Cisco likely needs credible recap, action, and sharing workflows as a baseline. The differentiation space appears less about summary existence and more about trust, governance, downstream workflow integration, and admin control.
+Implications for Cisco or Webex: Cisco likely needs credible recap, action, and sharing workflows as a baseline. The differentiation space appears less about summary existence and more about trust, governance, downstream workflow integration, and admin control.
