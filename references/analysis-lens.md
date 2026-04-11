@@ -26,6 +26,7 @@ Use these questions to turn research into PM judgment for Cisco.
 
 - Which Webex workload is actually in play: Meetings, Messaging, Calling, Contact Center, AI Agent, Devices, Control Hub, or a cross-suite workflow?
 - Which workload file was used as the primary Webex baseline?
+- What does `webex-packaging-and-gating.md` say about default-on behavior, admin scope, add-ons, recordings, transcripts, devices, or rollout friction for this workflow?
 - Is the capability native in the end-user experience, controlled in Control Hub, dependent on recordings or transcripts, or gated by SKU, language, queue, or agent profile?
 - Does Webex solve this with suite integration, contact center workflow design, telephony context, device context, or knowledge-base-backed AI?
 - What enterprise signals matter most here: admin scope, policy controls, auditability, routing or handoff continuity, device estate support, or CRM adjacency?

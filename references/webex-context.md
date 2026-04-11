@@ -9,7 +9,7 @@ The purpose is not to sell Webex. The purpose is to anchor the comparison in cur
 - Establish the current Webex baseline first.
 - Name the exact workload in scope before comparing vendors.
 - Separate end-user capability from admin enablement, packaging, language support, and operational dependencies.
-- Start with `source-map.md`, then choose the workload file that matches the battleground.
+- Start with `source-map.md`, then `webex-packaging-and-gating.md`, then choose the workload file that matches the battleground.
 
 ## Workload router
 

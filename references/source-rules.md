@@ -15,6 +15,7 @@ Prefer sources in this order:
 
 - If Cisco or Webex is part of the question, establish the current Webex baseline with official Webex sources before comparing competitors.
 - Start with `source-map.md` so the analysis uses concrete URLs rather than only summarized context.
+- Use `webex-packaging-and-gating.md` when the decision depends on whether a feature is default-on, admin-enabled, recording-dependent, device-limited, or tied to an add-on.
 - Prefer `help.webex.com` for workflow details, admin behavior, dependencies, and limitations.
 - Prefer `webex.com` for packaging, product family, positioning, and solution-level claims.
 - Prefer Webex trust and transparency materials for AI governance, privacy, and safety claims.
