@@ -15,6 +15,7 @@ This skill helps a PM:
 - identify convergence and likely table stakes
 - spot meaningful divergence versus noisy differences
 - combine PM-supplied internal notes with current public evidence
+- start from maintained competitor profiles for recurring Webex battlegrounds
 - score vendors on a repeatable decision rubric when that adds clarity
 - return a concise decision brief instead of a generic long-form market report
 
@@ -111,6 +112,7 @@ See:
 - [`references/webex-calling.md`](./references/webex-calling.md)
 - [`references/webex-contact-center.md`](./references/webex-contact-center.md)
 - [`references/webex-ai-agent.md`](./references/webex-ai-agent.md)
+- [`references/competitor-profiles/README.md`](./references/competitor-profiles/README.md)
 - [`references/gartner-ccaas-notes.md`](./references/gartner-ccaas-notes.md)
 - [`references/gartner-context.md`](./references/gartner-context.md)
 
@@ -123,6 +125,13 @@ See:
 ├── agents/
 │   └── openai.yaml
 └── references/
+    ├── competitor-profiles/
+    │   ├── README.md
+    │   ├── five9.md
+    │   ├── genesys.md
+    │   ├── microsoft-teams.md
+    │   ├── nice.md
+    │   └── zoom.md
     ├── analysis-lens.md
     ├── decision-rubric.md
     ├── gartner-ccaas-notes.md

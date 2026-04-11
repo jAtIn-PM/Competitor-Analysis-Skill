@@ -44,3 +44,11 @@ The goal is to make the skill source-driven instead of memory-driven. Start here
 - If the request is about agents, supervisors, queues, routing, or post-call operations, read `webex-contact-center.md`.
 - If the request is about digital or voice self-service agents, read `webex-ai-agent.md`.
 - If Gartner is in scope, read `gartner-ccaas-notes.md` and `gartner-context.md` after the workload file, not before it.
+
+## Maintained competitor profiles
+
+- Microsoft Teams: `competitor-profiles/microsoft-teams.md`
+- Zoom: `competitor-profiles/zoom.md`
+- Genesys: `competitor-profiles/genesys.md`
+- NICE: `competitor-profiles/nice.md`
+- Five9: `competitor-profiles/five9.md`

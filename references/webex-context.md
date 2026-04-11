@@ -41,6 +41,16 @@ The Webex AI overview page groups Cisco AI Assistant and Webex AI Agent across W
 - Does Cisco have leverage because of Control Hub, telephony, device estate, enterprise governance, or cross-workload continuity?
 - Are we evaluating customer experience operations, collaboration, or AI self-service? The answer changes the competitor set materially.
 
+## Competitor profile router
+
+If the user names one of these competitors, read the maintained profile after the workload file:
+
+- `competitor-profiles/microsoft-teams.md`
+- `competitor-profiles/zoom.md`
+- `competitor-profiles/genesys.md`
+- `competitor-profiles/nice.md`
+- `competitor-profiles/five9.md`
+
 ## Guardrail
 
 Do not assume "Webex" is one product. If the request does not identify the workload, narrow it before researching the market.

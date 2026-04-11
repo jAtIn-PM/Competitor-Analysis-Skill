@@ -12,7 +12,7 @@ When Cisco or Webex is part of the comparison, establish the current Webex basel
 ## Quick Start
 
 1. Constrain the question before researching. Lock the product/problem area, user or buyer, target segment, region, and any named competitors if the request already implies them.
-2. If Cisco or Webex is in scope, start with `references/source-map.md`, `references/webex-context.md`, and `references/webex-packaging-and-gating.md`, then read the workload file that best matches the question.
+2. If Cisco or Webex is in scope, start with `references/source-map.md`, `references/webex-context.md`, and `references/webex-packaging-and-gating.md`, then read the workload file that best matches the question. If a named competitor has a maintained profile in `references/competitor-profiles/`, read that too.
 3. Inventory the evidence the PM actually supplied. Call out internal artifacts, analyst reports, and notes in hand and identify what is still missing.
 4. Gather current public evidence with primary sources first. Prefer official product pages, docs, pricing pages, release notes, and announcements.
 5. If the user supplied Gartner or other analyst material, use `references/gartner-ccaas-notes.md` and `references/gartner-context.md` so analyst framing strengthens judgment without replacing product evidence.
@@ -55,6 +55,7 @@ Build the external view carefully.
   - `references/webex-contact-center.md`
   - `references/webex-ai-agent.md`
 - If the user provided Gartner material, read `references/gartner-ccaas-notes.md` and `references/gartner-context.md` after the workload file so analyst framing does not override current product evidence.
+- If a named competitor has a profile in `references/competitor-profiles/`, read it after the relevant Webex workload file so the comparison starts from a grounded baseline rather than broad market memory.
 - Use secondary sources only when primary evidence is unavailable or to triangulate positioning and market narrative.
 - Record concrete dates for evidence that may have changed recently.
 - Keep notes at the level of observable product behavior, packaging, pricing signals, positioning, and workflow shape.
@@ -107,6 +108,7 @@ The final answer should:
 - Read `references/webex-context.md` whenever Cisco or Webex is part of the comparison.
 - Read `references/webex-packaging-and-gating.md` whenever the judgment depends on default-on behavior, admin scope, add-ons, recordings, transcripts, devices, or rollout friction.
 - Read the workload file that matches the battleground.
+- Read a competitor profile in `references/competitor-profiles/` whenever the user names a covered competitor.
 - Read `references/gartner-ccaas-notes.md` and `references/gartner-context.md` whenever the user supplied Gartner material or wants analyst framing included.
 - Read `references/decision-rubric.md` whenever a weighted or scored comparison would make the recommendation clearer.
 - Read `references/output-template.md` before drafting the final answer so the shape stays consistent.
