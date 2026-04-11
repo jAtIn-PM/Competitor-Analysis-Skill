@@ -37,6 +37,7 @@ The goal is to make the skill source-driven instead of memory-driven. Start here
 
 ## Routing rules
 
+- If the request depends on what is default-on, admin-enabled, recording-dependent, device-limited, or add-on tied, read `webex-packaging-and-gating.md` before the workload file.
 - If the request is about meetings or recap workflows, read `webex-meetings.md`.
 - If the request is about spaces, messages, writing assistance, or knowledge retrieval, read `webex-messaging.md`.
 - If the request is about telephony, call recordings, or device surfaces, read `webex-calling.md`.

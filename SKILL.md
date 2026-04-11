@@ -12,7 +12,7 @@ When Cisco or Webex is part of the comparison, establish the current Webex basel
 ## Quick Start
 
 1. Constrain the question before researching. Lock the product/problem area, user or buyer, target segment, region, and any named competitors if the request already implies them.
-2. If Cisco or Webex is in scope, start with `references/source-map.md`, then `references/webex-context.md`, and then the workload file that best matches the question.
+2. If Cisco or Webex is in scope, start with `references/source-map.md`, `references/webex-context.md`, and `references/webex-packaging-and-gating.md`, then read the workload file that best matches the question.
 3. Inventory the evidence the PM actually supplied. Call out internal artifacts, analyst reports, and notes in hand and identify what is still missing.
 4. Gather current public evidence with primary sources first. Prefer official product pages, docs, pricing pages, release notes, and announcements.
 5. If the user supplied Gartner or other analyst material, use `references/gartner-ccaas-notes.md` and `references/gartner-context.md` so analyst framing strengthens judgment without replacing product evidence.
@@ -48,7 +48,7 @@ Read `references/source-rules.md` before using any evidence.
 Build the external view carefully.
 
 - Prefer primary sources in this order: official product pages, documentation, pricing pages, release notes, blogs, demos, and recorded events.
-- If Webex or Cisco is in scope, read `references/source-map.md` first, then `references/webex-context.md`, and then the workload file that best matches the battleground:
+- If Webex or Cisco is in scope, read `references/source-map.md` first, then `references/webex-context.md`, then `references/webex-packaging-and-gating.md`, and then the workload file that best matches the battleground:
   - `references/webex-meetings.md`
   - `references/webex-messaging.md`
   - `references/webex-calling.md`
@@ -67,7 +67,7 @@ Use the evidence to reduce ambiguity, not to create a generic market report.
 - Identify where solutions converge. This is the fastest path to table stakes.
 - Identify where solutions diverge. Distinguish between true differentiation, segment-specific adaptation, and inconsistent execution.
 - Compare what appears productized versus what appears to require services, customization, or enterprise effort.
-- When Webex is in scope, compare competitors against the current Webex baseline explicitly: what Webex already does, what is gated by admin controls or SKUs, what is workload-specific, and what still appears weak or missing.
+- When Webex is in scope, compare competitors against the current Webex baseline explicitly: what Webex already does, what is gated by admin controls or SKUs, what depends on recordings, transcripts, devices, or layouts, what is workload-specific, and what still appears weak or missing.
 - When Gartner material is provided, use it to sharpen category framing, vendor set, and buying criteria, but do not let quadrant placement or analyst language override current workflow evidence.
 - Separate facts from inference. Make it explicit when you are interpreting a pattern rather than citing a feature.
 - Translate findings into implications for Cisco: what looks necessary, what appears optional, where Cisco may have leverage, and which questions remain open.
@@ -104,6 +104,7 @@ The final answer should:
 - Read `references/source-rules.md` before evaluating evidence quality or mixing internal and public inputs.
 - Read `references/source-map.md` before live Webex or Cisco research so you start from concrete sources instead of memory.
 - Read `references/webex-context.md` whenever Cisco or Webex is part of the comparison.
+- Read `references/webex-packaging-and-gating.md` whenever the judgment depends on default-on behavior, admin scope, add-ons, recordings, transcripts, devices, or rollout friction.
 - Read the workload file that matches the battleground.
 - Read `references/gartner-ccaas-notes.md` and `references/gartner-context.md` whenever the user supplied Gartner material or wants analyst framing included.
 - Read `references/output-template.md` before drafting the final answer so the shape stays consistent.

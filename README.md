@@ -24,7 +24,7 @@ This repository now includes a Webex-aware workflow for Cisco comparisons.
 When Cisco or Webex is in scope, the skill is designed to:
 
 - establish the current Webex baseline first from official Webex sources
-- route itself through a source map and the correct workload file instead of one generic summary doc
+- route itself through a source map, a packaging-and-gating lens, and the correct workload file instead of one generic summary doc
 - distinguish end-user workflow from admin enablement, SKU gating, and language or recording dependencies
 - compare competitors against current Webex reality rather than a stale product impression
 - translate findings into implications for Cisco and Webex specifically
@@ -33,6 +33,7 @@ Start with:
 
 - [`references/source-map.md`](./references/source-map.md)
 - [`references/webex-context.md`](./references/webex-context.md)
+- [`references/webex-packaging-and-gating.md`](./references/webex-packaging-and-gating.md)
 
 Then use the workload file that matches the battleground.
 
@@ -101,6 +102,7 @@ See:
 - [`references/source-map.md`](./references/source-map.md)
 - [`references/analysis-lens.md`](./references/analysis-lens.md)
 - [`references/webex-context.md`](./references/webex-context.md)
+- [`references/webex-packaging-and-gating.md`](./references/webex-packaging-and-gating.md)
 - [`references/webex-meetings.md`](./references/webex-meetings.md)
 - [`references/webex-messaging.md`](./references/webex-messaging.md)
 - [`references/webex-calling.md`](./references/webex-calling.md)
@@ -128,6 +130,7 @@ See:
     ├── webex-calling.md
     ├── webex-contact-center.md
     ├── webex-context.md
+    ├── webex-packaging-and-gating.md
     ├── webex-meetings.md
     └── webex-messaging.md
 ```

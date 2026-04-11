@@ -21,6 +21,7 @@ Use this section when Cisco or Webex is in scope.
 
 - Workload in scope:
 - Primary Webex reference file used:
+- Packaging or gating signal:
 - What Webex appears to support today:
 - Important gating or limitations:
 - Sources and dates used:
@@ -80,8 +81,9 @@ Question being evaluated: How enterprise collaboration vendors handle AI meeting
 Current Webex baseline:
 - Workload in scope: Meetings
 - Primary Webex reference file used: `references/webex-meetings.md`
+- Packaging or gating signal: Baseline collaboration capability with admin and recording-transcript gating, rather than a clearly separate add-on in the public docs reviewed.
 - What Webex appears to support today: AI-generated meeting summaries for recorded meetings on the Webex Suite meeting platform.
-- Important gating or limitations: Admin enablement in Control Hub, recording dependency, English-language limitations.
+- Important gating or limitations: Admin enablement in Control Hub, recording dependency, transcript prerequisite, and English-language limitations.
 - Sources and dates used: Webex Help Center pages checked April 11, 2026.
 
 Convergence and table stakes: Multiple vendors now offer automated recap generation, action-item extraction, and sharable summaries directly in the post-meeting flow. This suggests recap creation itself is nearing table stakes for enterprise collaboration buyers rather than a durable differentiator.
