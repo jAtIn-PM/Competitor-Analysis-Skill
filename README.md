@@ -16,6 +16,7 @@ This skill helps a PM:
 - spot meaningful divergence versus noisy differences
 - combine PM-supplied internal notes with current public evidence
 - start from maintained competitor profiles for recurring Webex battlegrounds
+- surface grounded Cisco or Webex right-to-win themes without turning them into generic platform claims
 - score vendors on a repeatable decision rubric when that adds clarity
 - return a concise decision brief instead of a generic long-form market report
 
@@ -29,6 +30,7 @@ When Cisco or Webex is in scope, the skill is designed to:
 - route itself through a source map, a packaging-and-gating lens, and the correct workload file instead of one generic summary doc
 - distinguish end-user workflow from admin enablement, SKU gating, and language or recording dependencies
 - compare competitors against current Webex reality rather than a stale product impression
+- separate durable Cisco leverage from narrow feature parity
 - translate findings into implications for Cisco and Webex specifically
 
 Start with:
@@ -37,7 +39,7 @@ Start with:
 - [`references/webex-context.md`](./references/webex-context.md)
 - [`references/webex-packaging-and-gating.md`](./references/webex-packaging-and-gating.md)
 
-Then use the workload file that matches the battleground.
+Then use the workload file that matches the battleground, and `references/webex-right-to-win.md` when the question is about Cisco leverage rather than parity alone.
 
 ## Gartner And Analyst Context
 
@@ -68,6 +70,7 @@ The default deliverable is a compact decision brief with:
 - convergence and table stakes
 - notable divergence
 - implications for Cisco or Webex
+- Cisco right to win when relevant
 - open questions and confidence
 
 See [`references/output-template.md`](./references/output-template.md).
@@ -107,6 +110,7 @@ See:
 - [`references/decision-rubric.md`](./references/decision-rubric.md)
 - [`references/webex-context.md`](./references/webex-context.md)
 - [`references/webex-packaging-and-gating.md`](./references/webex-packaging-and-gating.md)
+- [`references/webex-right-to-win.md`](./references/webex-right-to-win.md)
 - [`references/webex-meetings.md`](./references/webex-meetings.md)
 - [`references/webex-messaging.md`](./references/webex-messaging.md)
 - [`references/webex-calling.md`](./references/webex-calling.md)
@@ -144,6 +148,7 @@ See:
     ├── webex-contact-center.md
     ├── webex-context.md
     ├── webex-packaging-and-gating.md
+    ├── webex-right-to-win.md
     ├── webex-meetings.md
     └── webex-messaging.md
 ```
