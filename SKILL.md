@@ -12,7 +12,7 @@ When Cisco or Webex is part of the comparison, establish the current Webex basel
 ## Quick Start
 
 1. Constrain the question before researching. Lock the product/problem area, user or buyer, target segment, region, and any named competitors if the request already implies them.
-2. If Cisco or Webex is in scope, start with `references/source-map.md`, `references/webex-context.md`, and `references/webex-packaging-and-gating.md`, then read the workload file that best matches the question. If a named competitor has a maintained profile in `references/competitor-profiles/`, read that too.
+2. If Cisco or Webex is in scope, start with `references/source-map.md`, `references/webex-context.md`, and `references/webex-packaging-and-gating.md`, then read the workload file that best matches the question. If the recommendation depends on where Cisco has durable leverage, read `references/webex-right-to-win.md`. If a named competitor has a maintained profile in `references/competitor-profiles/`, read that too.
 3. Inventory the evidence the PM actually supplied. Call out internal artifacts, analyst reports, and notes in hand and identify what is still missing.
 4. Gather current public evidence with primary sources first. Prefer official product pages, docs, pricing pages, release notes, and announcements.
 5. If the user supplied Gartner or other analyst material, use `references/gartner-ccaas-notes.md` and `references/gartner-context.md` so analyst framing strengthens judgment without replacing product evidence.
@@ -55,6 +55,7 @@ Build the external view carefully.
   - `references/webex-contact-center.md`
   - `references/webex-ai-agent.md`
 - If the user provided Gartner material, read `references/gartner-ccaas-notes.md` and `references/gartner-context.md` after the workload file so analyst framing does not override current product evidence.
+- If the recommendation depends on why Cisco may win, read `references/webex-right-to-win.md` after the relevant Webex workload file so the implication section is grounded in current admin, device, telephony, and CX signals.
 - If a named competitor has a profile in `references/competitor-profiles/`, read it after the relevant Webex workload file so the comparison starts from a grounded baseline rather than broad market memory.
 - Use secondary sources only when primary evidence is unavailable or to triangulate positioning and market narrative.
 - Record concrete dates for evidence that may have changed recently.
@@ -74,6 +75,7 @@ Use the evidence to reduce ambiguity, not to create a generic market report.
 - Translate findings into implications for Cisco: what looks necessary, what appears optional, where Cisco may have leverage, and which questions remain open.
 
 Read `references/analysis-lens.md` during synthesis.
+Read `references/webex-right-to-win.md` when the key question is where Cisco has durable leverage rather than feature parity alone.
 Read `references/decision-rubric.md` when the user would benefit from a scored or dimension-based comparison.
 
 ## 5. Return the Decision Brief
@@ -108,6 +110,7 @@ The final answer should:
 - Read `references/webex-context.md` whenever Cisco or Webex is part of the comparison.
 - Read `references/webex-packaging-and-gating.md` whenever the judgment depends on default-on behavior, admin scope, add-ons, recordings, transcripts, devices, or rollout friction.
 - Read the workload file that matches the battleground.
+- Read `references/webex-right-to-win.md` whenever the user wants implications for Cisco, Webex leverage, or a grounded view of where Cisco may still win.
 - Read a competitor profile in `references/competitor-profiles/` whenever the user names a covered competitor.
 - Read `references/gartner-ccaas-notes.md` and `references/gartner-context.md` whenever the user supplied Gartner material or wants analyst framing included.
 - Read `references/decision-rubric.md` whenever a weighted or scored comparison would make the recommendation clearer.

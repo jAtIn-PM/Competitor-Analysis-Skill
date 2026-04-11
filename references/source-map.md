@@ -43,6 +43,7 @@ The goal is to make the skill source-driven instead of memory-driven. Start here
 - If the request is about telephony, call recordings, or device surfaces, read `webex-calling.md`.
 - If the request is about agents, supervisors, queues, routing, or post-call operations, read `webex-contact-center.md`.
 - If the request is about digital or voice self-service agents, read `webex-ai-agent.md`.
+- If the request asks where Cisco has leverage, differentiation room, or a durable right to win, read `webex-right-to-win.md` after the workload file.
 - If Gartner is in scope, read `gartner-ccaas-notes.md` and `gartner-context.md` after the workload file, not before it.
 
 ## Maintained competitor profiles

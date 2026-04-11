@@ -30,7 +30,8 @@ Use these questions to turn research into PM judgment for Cisco.
 - Is the capability native in the end-user experience, controlled in Control Hub, dependent on recordings or transcripts, or gated by SKU, language, queue, or agent profile?
 - Does Webex solve this with suite integration, contact center workflow design, telephony context, device context, or knowledge-base-backed AI?
 - What enterprise signals matter most here: admin scope, policy controls, auditability, routing or handoff continuity, device estate support, or CRM adjacency?
-- Where does Webex have a plausible right to win because of installed base, enterprise governance, cross-workload integration, or customer-experience depth?
+- Which right-to-win pillar from `webex-right-to-win.md` actually matters in this buying motion?
+- Where does Webex have a plausible right to win because of enterprise governance, cross-workload integration, telephony depth, device estate, or customer-experience adjacency?
 
 ## Packaging and monetization
 
@@ -55,6 +56,7 @@ Use these questions to turn research into PM judgment for Cisco.
 
 - What seems necessary for Cisco to remain credible in this space?
 - Where might Cisco have a right to play or a right to win?
+- Which Cisco advantage is productized today versus still more adjacency story than workflow proof?
 - What should be treated as a market expectation versus an optional differentiator?
 - What open questions would materially change the recommendation?
 

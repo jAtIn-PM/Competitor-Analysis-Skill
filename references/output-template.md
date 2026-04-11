@@ -68,6 +68,14 @@ Translate the market pattern into concrete product implications:
 - What may be optional
 - Where Cisco may have leverage or differentiation room
 
+### Cisco right to win
+
+Use this section when Cisco or Webex is in scope and the answer depends on more than feature parity.
+
+- Most relevant leverage pillar:
+- Why it matters in this buying motion:
+- Why it looks credible today:
+
 ### Open questions and confidence
 
 - Missing evidence:
@@ -99,3 +107,5 @@ Current Webex baseline:
 Convergence and table stakes: Multiple vendors now offer automated recap generation, action-item extraction, and sharable summaries directly in the post-meeting flow. This suggests recap creation itself is nearing table stakes for enterprise collaboration buyers rather than a durable differentiator.
 
 Implications for Cisco or Webex: Cisco likely needs credible recap, action, and sharing workflows as a baseline. The differentiation space appears less about summary existence and more about trust, governance, downstream workflow integration, and admin control.
+
+Cisco right to win: For IT-managed deployments, Cisco's most credible leverage is enterprise administration and governance through Control Hub rather than recap novelty alone.

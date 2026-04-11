@@ -10,6 +10,7 @@ The purpose is not to sell Webex. The purpose is to anchor the comparison in cur
 - Name the exact workload in scope before comparing vendors.
 - Separate end-user capability from admin enablement, packaging, language support, and operational dependencies.
 - Start with `source-map.md`, then `webex-packaging-and-gating.md`, then choose the workload file that matches the battleground.
+- If the recommendation depends on Cisco leverage, read `webex-right-to-win.md` after the workload file instead of inferring a right to win from brand familiarity.
 
 ## Workload router
 
@@ -40,6 +41,12 @@ The Webex AI overview page groups Cisco AI Assistant and Webex AI Agent across W
 - Does the competitor rely on services and workflow design where Webex appears productized, or the reverse?
 - Does Cisco have leverage because of Control Hub, telephony, device estate, enterprise governance, or cross-workload continuity?
 - Are we evaluating customer experience operations, collaboration, or AI self-service? The answer changes the competitor set materially.
+
+## Cisco leverage router
+
+If the user is asking where Cisco has durable leverage, read:
+
+- `webex-right-to-win.md`
 
 ## Competitor profile router
 
