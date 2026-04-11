@@ -58,6 +58,12 @@ Use these questions to turn research into PM judgment for Cisco.
 - What should be treated as a market expectation versus an optional differentiator?
 - What open questions would materially change the recommendation?
 
+## Rubric check
+
+- Would a scored comparison make the decision easier to understand, or would it add false precision?
+- Which rubric dimensions matter most for this buyer and workflow?
+- If Webex scores lower on one dimension, is that offset by a stronger score somewhere more strategically important?
+
 ## Guardrail
 
 Do not reduce the output to "competitor A has feature X and competitor B has feature Y." The value of this skill is in surfacing patterns, implications, and confidence gaps that improve PM judgment.

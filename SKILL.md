@@ -16,7 +16,7 @@ When Cisco or Webex is part of the comparison, establish the current Webex basel
 3. Inventory the evidence the PM actually supplied. Call out internal artifacts, analyst reports, and notes in hand and identify what is still missing.
 4. Gather current public evidence with primary sources first. Prefer official product pages, docs, pricing pages, release notes, and announcements.
 5. If the user supplied Gartner or other analyst material, use `references/gartner-ccaas-notes.md` and `references/gartner-context.md` so analyst framing strengthens judgment without replacing product evidence.
-6. Synthesize into PM judgment. Highlight convergence, table stakes, divergence, and implications for Cisco.
+6. Synthesize into PM judgment. Highlight convergence, table stakes, divergence, and implications for Cisco. Use `references/decision-rubric.md` when a structured comparison or scoring lens would improve clarity.
 7. Return the default decision brief from `references/output-template.md`.
 
 ## Workflow
@@ -73,6 +73,7 @@ Use the evidence to reduce ambiguity, not to create a generic market report.
 - Translate findings into implications for Cisco: what looks necessary, what appears optional, where Cisco may have leverage, and which questions remain open.
 
 Read `references/analysis-lens.md` during synthesis.
+Read `references/decision-rubric.md` when the user would benefit from a scored or dimension-based comparison.
 
 ## 5. Return the Decision Brief
 
@@ -107,6 +108,7 @@ The final answer should:
 - Read `references/webex-packaging-and-gating.md` whenever the judgment depends on default-on behavior, admin scope, add-ons, recordings, transcripts, devices, or rollout friction.
 - Read the workload file that matches the battleground.
 - Read `references/gartner-ccaas-notes.md` and `references/gartner-context.md` whenever the user supplied Gartner material or wants analyst framing included.
+- Read `references/decision-rubric.md` whenever a weighted or scored comparison would make the recommendation clearer.
 - Read `references/output-template.md` before drafting the final answer so the shape stays consistent.
 
 ## Typical Requests
