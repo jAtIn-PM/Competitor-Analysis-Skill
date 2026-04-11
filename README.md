@@ -24,11 +24,17 @@ This repository now includes a Webex-aware workflow for Cisco comparisons.
 When Cisco or Webex is in scope, the skill is designed to:
 
 - establish the current Webex baseline first from official Webex sources
+- route itself through a source map and the correct workload file instead of one generic summary doc
 - distinguish end-user workflow from admin enablement, SKU gating, and language or recording dependencies
 - compare competitors against current Webex reality rather than a stale product impression
 - translate findings into implications for Cisco and Webex specifically
 
-See [`references/webex-context.md`](./references/webex-context.md).
+Start with:
+
+- [`references/source-map.md`](./references/source-map.md)
+- [`references/webex-context.md`](./references/webex-context.md)
+
+Then use the workload file that matches the battleground.
 
 ## Gartner And Analyst Context
 
@@ -41,7 +47,10 @@ That means the skill will:
 - avoid reproducing proprietary analyst content beyond brief paraphrases
 - call out the report date so the user can judge staleness risk
 
-See [`references/gartner-context.md`](./references/gartner-context.md).
+See:
+
+- [`references/gartner-ccaas-notes.md`](./references/gartner-ccaas-notes.md)
+- [`references/gartner-context.md`](./references/gartner-context.md)
 
 ## Default Output
 
@@ -49,6 +58,8 @@ The default deliverable is a compact decision brief with:
 
 - question being evaluated
 - scope and competitors reviewed
+- current Webex baseline when relevant
+- analyst framing used when relevant
 - key evidence with dates
 - convergence and table stakes
 - notable divergence
@@ -87,8 +98,15 @@ The skill is intentionally opinionated about evidence quality:
 See:
 
 - [`references/source-rules.md`](./references/source-rules.md)
+- [`references/source-map.md`](./references/source-map.md)
 - [`references/analysis-lens.md`](./references/analysis-lens.md)
 - [`references/webex-context.md`](./references/webex-context.md)
+- [`references/webex-meetings.md`](./references/webex-meetings.md)
+- [`references/webex-messaging.md`](./references/webex-messaging.md)
+- [`references/webex-calling.md`](./references/webex-calling.md)
+- [`references/webex-contact-center.md`](./references/webex-contact-center.md)
+- [`references/webex-ai-agent.md`](./references/webex-ai-agent.md)
+- [`references/gartner-ccaas-notes.md`](./references/gartner-ccaas-notes.md)
 - [`references/gartner-context.md`](./references/gartner-context.md)
 
 ## Repository Structure
@@ -101,10 +119,17 @@ See:
 │   └── openai.yaml
 └── references/
     ├── analysis-lens.md
+    ├── gartner-ccaas-notes.md
     ├── gartner-context.md
     ├── output-template.md
+    ├── source-map.md
     ├── source-rules.md
-    └── webex-context.md
+    ├── webex-ai-agent.md
+    ├── webex-calling.md
+    ├── webex-contact-center.md
+    ├── webex-context.md
+    ├── webex-meetings.md
+    └── webex-messaging.md
 ```
 
 ## Installation Notes

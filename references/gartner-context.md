@@ -16,17 +16,17 @@ That framing is useful, but it is not enough by itself to tell you what vendors 
 
 ## What Gartner is good for
 
-- Defining the market category and likely vendor set
-- Highlighting buying criteria or evaluation dimensions
-- Surfacing strategic shifts that should influence the comparison
-- Stress-testing whether the PM is looking at the right battleground
+- Defining the market category and likely vendor set.
+- Highlighting buying criteria or evaluation dimensions.
+- Surfacing strategic shifts that should influence the comparison.
+- Stress-testing whether the PM is looking at the right battleground.
 
 ## What Gartner is not good for
 
-- Proving current feature availability
-- Proving current packaging or pricing
-- Settling workflow-detail questions that require product documentation
-- Replacing direct product evidence with quadrant placement
+- Proving current feature availability.
+- Proving current packaging or pricing.
+- Settling workflow-detail questions that require product documentation.
+- Replacing direct product evidence with quadrant placement.
 
 ## How to use Gartner in the final brief
 
@@ -35,6 +35,7 @@ That framing is useful, but it is not enough by itself to tell you what vendors 
 - Keep the contribution at the level of market framing, category boundaries, or evaluation lens.
 - Validate product claims with current official vendor sources.
 - If the Gartner frame and live product evidence point in different directions, say so explicitly.
+- Prefer `gartner-ccaas-notes.md` for repo-contained takeaways before paraphrasing directly from the report.
 
 ## CCaaS-specific prompts for this Gartner artifact
 
