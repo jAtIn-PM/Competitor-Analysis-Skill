@@ -29,6 +29,7 @@ Use these questions to turn research into PM judgment for Cisco.
 - What does `webex-packaging-and-gating.md` say about default-on behavior, admin scope, add-ons, recordings, transcripts, devices, or rollout friction for this workflow?
 - Is the capability native in the end-user experience, controlled in Control Hub, dependent on recordings or transcripts, or gated by SKU, language, queue, or agent profile?
 - Does Webex solve this with suite integration, contact center workflow design, telephony context, device context, or knowledge-base-backed AI?
+- Which focused Webex files materially changed the comparison: admin surfaces, devices, agent assist, supervisor analytics, or self-service?
 - What enterprise signals matter most here: admin scope, policy controls, auditability, routing or handoff continuity, device estate support, or CRM adjacency?
 - Which right-to-win pillar from `webex-right-to-win.md` actually matters in this buying motion?
 - Where does Webex have a plausible right to win because of enterprise governance, cross-workload integration, telephony depth, device estate, or customer-experience adjacency?
@@ -57,6 +58,7 @@ Use these questions to turn research into PM judgment for Cisco.
 - What seems necessary for Cisco to remain credible in this space?
 - Where might Cisco have a right to play or a right to win?
 - Which Cisco advantage is productized today versus still more adjacency story than workflow proof?
+- What does `webex-win-loss-patterns.md` suggest, and does current evidence support or overturn that pattern here?
 - What should be treated as a market expectation versus an optional differentiator?
 - What open questions would materially change the recommendation?
 
@@ -64,6 +66,7 @@ Use these questions to turn research into PM judgment for Cisco.
 
 - Would a scored comparison make the decision easier to understand, or would it add false precision?
 - Which rubric dimensions matter most for this buyer and workflow?
+- Would an evidence log improve confidence discipline before scoring?
 - If Webex scores lower on one dimension, is that offset by a stronger score somewhere more strategically important?
 
 ## Guardrail

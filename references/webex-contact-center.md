@@ -32,6 +32,14 @@ Use this file for agent, supervisor, analyst, queue, routing, transcription, and
 - Salesforce
 - Zoom Contact Center
 
+## Deep-dive router
+
+Use these files when the contact-center comparison is narrower than a broad CCaaS overview:
+
+- `webex-agent-assist.md` for live guidance and real-time assistance to agents
+- `webex-supervisor-analytics.md` for reporting, topic analytics, supervisor workflows, and WFO
+- `webex-self-service.md` for AI agents, IVR automation, and self-service depth
+
 ## Key questions
 
 - Is the real battleground classic CCaaS, CRM-led service operations, or AI-agent platforms?

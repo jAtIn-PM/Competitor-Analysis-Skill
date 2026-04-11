@@ -35,7 +35,7 @@ These weights are defaults, not a law. Change them only when the buyer or battle
 | Packaging and commercial signal | 10 | Base product vs add-on, bundling strategy, monetization intent, and target-segment signal |
 | Productization and AI maturity | 15 | How integrated, reliable, and operationalized the workflow appears today |
 | Cisco or Webex right to win | 15 | Use `webex-right-to-win.md` to ground where Cisco has leverage because of Control Hub, devices, telephony, governance, suite integration, or CX depth |
-| Evidence confidence | 10 | How well the score is supported by current primary evidence |
+| Evidence confidence | 10 | How well the score is supported by current primary evidence, ideally captured in `evidence-log-template.md` for larger comparisons |
 
 Total default weight: `100`
 
@@ -45,9 +45,10 @@ Total default weight: `100`
 2. Score each competitor against the same exact workflow, buyer, and deployment context.
 3. Keep one short explanation per score. Do not leave naked numbers.
 4. Separate observed evidence from inference when justifying a score.
-5. Use `webex-right-to-win.md` when scoring Cisco leverage so the judgment is tied to current product reality rather than generic platform language.
-6. If the vendor is strong only because the scope is narrower, say that.
-7. If the vendor is weaker on workflow but stronger on packaging or rollout, preserve that tradeoff instead of flattening it.
+5. Use `evidence-log-template.md` when the comparison spans several vendors or when the confidence dimension will be contested.
+6. Use `webex-right-to-win.md` when scoring Cisco leverage so the judgment is tied to current product reality rather than generic platform language.
+7. If the vendor is strong only because the scope is narrower, say that.
+8. If the vendor is weaker on workflow but stronger on packaging or rollout, preserve that tradeoff instead of flattening it.
 
 ## Output format
 

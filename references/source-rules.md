@@ -33,6 +33,7 @@ Prefer sources in this order:
 - Competitive information changes quickly. Include concrete dates for any public claim that depends on current packaging, pricing, feature availability, or positioning.
 - Prefer the most current source available.
 - When using an older source because nothing newer exists, say that directly.
+- Read `source-refresh-playbook.md` when pricing, packaging, AI availability, or a fast-moving battleground could materially change the recommendation.
 - When a source map entry becomes stale, update it after the live analysis rather than silently relying on it.
 
 ## Analyst material
@@ -47,6 +48,7 @@ Prefer sources in this order:
 
 - Keep a clear line between observed facts and inferred conclusions.
 - Use multiple sources only when they materially improve confidence.
+- Use `evidence-log-template.md` when the analysis spans several vendors or when pricing and gating create many high-impact claims.
 - Do not overload the output with citations. Surface the most decision-relevant evidence.
 - When evidence is weak, say "evidence is limited" instead of filling gaps with generic market assumptions.
 

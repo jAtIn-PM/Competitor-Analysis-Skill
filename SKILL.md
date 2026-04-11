@@ -12,12 +12,12 @@ When Cisco or Webex is part of the comparison, establish the current Webex basel
 ## Quick Start
 
 1. Constrain the question before researching. Lock the product/problem area, user or buyer, target segment, region, and any named competitors if the request already implies them.
-2. If Cisco or Webex is in scope, start with `references/source-map.md`, `references/webex-context.md`, and `references/webex-packaging-and-gating.md`, then read the workload file that best matches the question. If the recommendation depends on where Cisco has durable leverage, read `references/webex-right-to-win.md`. If a named competitor has a maintained profile in `references/competitor-profiles/`, read that too.
+2. If Cisco or Webex is in scope, start with `references/source-map.md`, `references/webex-context.md`, and `references/webex-packaging-and-gating.md`, then read the workload file that best matches the question. If the battleground is admin-heavy, device-heavy, or a deep contact-center workflow, read the focused Webex reference file too. If the recommendation depends on where Cisco has durable leverage, read `references/webex-right-to-win.md`. If a named competitor has a maintained profile in `references/competitor-profiles/`, read that too.
 3. Inventory the evidence the PM actually supplied. Call out internal artifacts, analyst reports, and notes in hand and identify what is still missing.
 4. Gather current public evidence with primary sources first. Prefer official product pages, docs, pricing pages, release notes, and announcements.
 5. If the user supplied Gartner or other analyst material, use `references/gartner-ccaas-notes.md` and `references/gartner-context.md` so analyst framing strengthens judgment without replacing product evidence.
 6. Synthesize into PM judgment. Highlight convergence, table stakes, divergence, and implications for Cisco. Use `references/decision-rubric.md` when a structured comparison or scoring lens would improve clarity.
-7. Return the default decision brief from `references/output-template.md`.
+7. Return the default decision brief from `references/output-template.md`, unless the user explicitly asked for `references/output-template-exec-brief.md`, `references/output-template-battlecard.md`, or `references/output-template-gap-analysis.md`.
 
 ## Workflow
 
@@ -54,9 +54,17 @@ Build the external view carefully.
   - `references/webex-calling.md`
   - `references/webex-contact-center.md`
   - `references/webex-ai-agent.md`
+  - `references/webex-admin-surfaces.md` when the battleground is Control Hub, rollout, governance, or workspace administration
+  - `references/webex-devices-context.md` when the battleground depends on phones, room devices, or shared workspaces
+- If the Contact Center comparison narrows to a specific motion, also read:
+  - `references/webex-agent-assist.md`
+  - `references/webex-supervisor-analytics.md`
+  - `references/webex-self-service.md`
 - If the user provided Gartner material, read `references/gartner-ccaas-notes.md` and `references/gartner-context.md` after the workload file so analyst framing does not override current product evidence.
 - If the recommendation depends on why Cisco may win, read `references/webex-right-to-win.md` after the relevant Webex workload file so the implication section is grounded in current admin, device, telephony, and CX signals.
+- If source freshness or packaging drift may change the judgment, read `references/source-refresh-playbook.md` and capture material claims in `references/evidence-log-template.md`.
 - If a named competitor has a profile in `references/competitor-profiles/`, read it after the relevant Webex workload file so the comparison starts from a grounded baseline rather than broad market memory.
+- If the user wants a directional battlecard or likely decision dynamics, read `references/webex-win-loss-patterns.md` after the baseline and competitor evidence, not before.
 - Use secondary sources only when primary evidence is unavailable or to triangulate positioning and market narrative.
 - Record concrete dates for evidence that may have changed recently.
 - Keep notes at the level of observable product behavior, packaging, pricing signals, positioning, and workflow shape.
@@ -76,11 +84,19 @@ Use the evidence to reduce ambiguity, not to create a generic market report.
 
 Read `references/analysis-lens.md` during synthesis.
 Read `references/webex-right-to-win.md` when the key question is where Cisco has durable leverage rather than feature parity alone.
+Read `references/webex-win-loss-patterns.md` when the user wants battlecard-style directional judgment, but do not let it override current evidence.
 Read `references/decision-rubric.md` when the user would benefit from a scored or dimension-based comparison.
+Read `references/evidence-log-template.md` when the analysis spans several vendors or needs a traceable evidence trail.
 
 ## 5. Return the Decision Brief
 
-Use the default structure in `references/output-template.md`.
+Use the default structure in `references/output-template.md` unless the user explicitly asks for a different output mode.
+
+Use these alternates when they fit better:
+
+- `references/output-template-exec-brief.md`
+- `references/output-template-battlecard.md`
+- `references/output-template-gap-analysis.md`
 
 The final answer should:
 
@@ -101,6 +117,7 @@ The final answer should:
 - When evidence is mixed or thin, say so plainly.
 - If the public picture is fast-moving, note the exact dates used and the risk that the market has moved since then.
 - Do not let Gartner placement or analyst labels substitute for current product evidence.
+- Do not let maintained win-loss patterns substitute for current product evidence.
 - Do not reproduce proprietary Gartner content beyond short, necessary paraphrases or a brief excerpt when the user supplied the document and explicitly needs it.
 
 ## Reference Map
@@ -110,11 +127,16 @@ The final answer should:
 - Read `references/webex-context.md` whenever Cisco or Webex is part of the comparison.
 - Read `references/webex-packaging-and-gating.md` whenever the judgment depends on default-on behavior, admin scope, add-ons, recordings, transcripts, devices, or rollout friction.
 - Read the workload file that matches the battleground.
+- Read `references/webex-admin-surfaces.md` for Control Hub, governance, troubleshooting, roles, rollout, or workspace administration.
+- Read `references/webex-devices-context.md` for devices, rooms, phones, workspaces, or endpoint-led differentiation.
+- Read `references/webex-agent-assist.md`, `references/webex-supervisor-analytics.md`, or `references/webex-self-service.md` for deeper contact-center comparisons.
 - Read `references/webex-right-to-win.md` whenever the user wants implications for Cisco, Webex leverage, or a grounded view of where Cisco may still win.
+- Read `references/webex-win-loss-patterns.md` only after the baseline and competitor evidence when the user wants likely decision dynamics.
+- Read `references/source-refresh-playbook.md` and `references/evidence-log-template.md` whenever freshness, pricing drift, or multi-vendor traceability matters.
 - Read a competitor profile in `references/competitor-profiles/` whenever the user names a covered competitor.
 - Read `references/gartner-ccaas-notes.md` and `references/gartner-context.md` whenever the user supplied Gartner material or wants analyst framing included.
 - Read `references/decision-rubric.md` whenever a weighted or scored comparison would make the recommendation clearer.
-- Read `references/output-template.md` before drafting the final answer so the shape stays consistent.
+- Read `references/output-template.md` before drafting the final answer so the shape stays consistent, or use an alternate output template when the user asks for a different format.
 
 ## Typical Requests
 
@@ -122,4 +144,6 @@ The final answer should:
 - "Compare our idea to the market and tell me what looks table stakes versus differentiated."
 - "I have internal notes plus a few competitor names. Turn that into a concise decision brief for Cisco."
 - "Use $competitor-analysis-skill to compare Webex Contact Center AI Assistant against Genesys, NICE, and Five9."
+- "Turn this into an exec brief for leadership, not a full market report."
+- "Create a battlecard for Webex versus RingCentral in AI-heavy calling."
 - "Anchor this analysis in current Webex help docs and the attached Gartner Magic Quadrant."

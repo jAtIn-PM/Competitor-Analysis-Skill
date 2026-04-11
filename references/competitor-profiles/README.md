@@ -13,8 +13,16 @@ The purpose of these files is not to replace live research. The purpose is to gi
 
 ## Current profiles
 
+### Collaboration and calling
+
 - `microsoft-teams.md`
 - `zoom.md`
+- `ringcentral.md`
+- `dialpad.md`
+
+### Contact center and service
+
 - `genesys.md`
 - `nice.md`
 - `five9.md`
+- `salesforce.md`
