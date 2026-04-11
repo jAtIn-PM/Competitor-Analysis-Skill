@@ -14,6 +14,7 @@ Prefer sources in this order:
 ## Cisco and Webex anchor
 
 - If Cisco or Webex is part of the question, establish the current Webex baseline with official Webex sources before comparing competitors.
+- Start with `source-map.md` so the analysis uses concrete URLs rather than only summarized context.
 - Prefer `help.webex.com` for workflow details, admin behavior, dependencies, and limitations.
 - Prefer `webex.com` for packaging, product family, positioning, and solution-level claims.
 - Prefer Webex trust and transparency materials for AI governance, privacy, and safety claims.
@@ -31,6 +32,7 @@ Prefer sources in this order:
 - Competitive information changes quickly. Include concrete dates for any public claim that depends on current packaging, pricing, feature availability, or positioning.
 - Prefer the most current source available.
 - When using an older source because nothing newer exists, say that directly.
+- When a source map entry becomes stale, update it after the live analysis rather than silently relying on it.
 
 ## Analyst material
 
@@ -54,6 +56,7 @@ Prefer sources in this order:
 - A release note or announcement that dates feature availability.
 - A demo or screenshot that confirms actual UX shape.
 - A help center article that clarifies what is self-serve versus admin-configured.
+- A maintained source map that points to the exact pages the model should recheck.
 - An analyst report that explains category boundaries or evaluation criteria, as long as product behavior is still validated elsewhere.
 
 ## What weak evidence looks like

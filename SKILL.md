@@ -12,10 +12,10 @@ When Cisco or Webex is part of the comparison, establish the current Webex basel
 ## Quick Start
 
 1. Constrain the question before researching. Lock the product/problem area, user or buyer, target segment, region, and any named competitors if the request already implies them.
-2. If Cisco or Webex is in scope, establish the current Webex baseline first using `references/webex-context.md` and current official Webex sources.
+2. If Cisco or Webex is in scope, start with `references/source-map.md`, then `references/webex-context.md`, and then the workload file that best matches the question.
 3. Inventory the evidence the PM actually supplied. Call out internal artifacts, analyst reports, and notes in hand and identify what is still missing.
 4. Gather current public evidence with primary sources first. Prefer official product pages, docs, pricing pages, release notes, and announcements.
-5. If the user supplied Gartner or other analyst material, use `references/gartner-context.md` so the analyst framing strengthens judgment without replacing product evidence.
+5. If the user supplied Gartner or other analyst material, use `references/gartner-ccaas-notes.md` and `references/gartner-context.md` so analyst framing strengthens judgment without replacing product evidence.
 6. Synthesize into PM judgment. Highlight convergence, table stakes, divergence, and implications for Cisco.
 7. Return the default decision brief from `references/output-template.md`.
 
@@ -48,8 +48,13 @@ Read `references/source-rules.md` before using any evidence.
 Build the external view carefully.
 
 - Prefer primary sources in this order: official product pages, documentation, pricing pages, release notes, blogs, demos, and recorded events.
-- If Webex or Cisco is in scope, read `references/webex-context.md` before broadening the search so the comparison starts from the current Webex baseline instead of a stale mental model.
-- If the user provided Gartner material, read `references/gartner-context.md` before using it so analyst framing is kept separate from feature verification.
+- If Webex or Cisco is in scope, read `references/source-map.md` first, then `references/webex-context.md`, and then the workload file that best matches the battleground:
+  - `references/webex-meetings.md`
+  - `references/webex-messaging.md`
+  - `references/webex-calling.md`
+  - `references/webex-contact-center.md`
+  - `references/webex-ai-agent.md`
+- If the user provided Gartner material, read `references/gartner-ccaas-notes.md` and `references/gartner-context.md` after the workload file so analyst framing does not override current product evidence.
 - Use secondary sources only when primary evidence is unavailable or to triangulate positioning and market narrative.
 - Record concrete dates for evidence that may have changed recently.
 - Keep notes at the level of observable product behavior, packaging, pricing signals, positioning, and workflow shape.
@@ -78,6 +83,7 @@ The final answer should:
 - Stay concise and PM-facing.
 - Include dates for current public evidence.
 - Include a Webex baseline subsection when Cisco or Webex is in scope.
+- Include the primary sources checked when that helps the reader trust the output.
 - Distinguish facts, inference, and recommendations.
 - Call out confidence level and missing evidence.
 - Include one compact comparison table when it helps the reader scan quickly.
@@ -96,9 +102,10 @@ The final answer should:
 ## Reference Map
 
 - Read `references/source-rules.md` before evaluating evidence quality or mixing internal and public inputs.
-- Read `references/analysis-lens.md` when comparing market patterns and translating them into Cisco implications.
+- Read `references/source-map.md` before live Webex or Cisco research so you start from concrete sources instead of memory.
 - Read `references/webex-context.md` whenever Cisco or Webex is part of the comparison.
-- Read `references/gartner-context.md` whenever the user supplied Gartner material or wants analyst framing included.
+- Read the workload file that matches the battleground.
+- Read `references/gartner-ccaas-notes.md` and `references/gartner-context.md` whenever the user supplied Gartner material or wants analyst framing included.
 - Read `references/output-template.md` before drafting the final answer so the shape stays consistent.
 
 ## Typical Requests

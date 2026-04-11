@@ -20,6 +20,7 @@ State the product problem or workflow being compared in one or two sentences.
 Use this section when Cisco or Webex is in scope.
 
 - Workload in scope:
+- Primary Webex reference file used:
 - What Webex appears to support today:
 - Important gating or limitations:
 - Sources and dates used:
@@ -35,6 +36,10 @@ Use this section only when the user supplied Gartner or other analyst material.
 ### Key evidence
 
 Summarize the most decision-relevant observations with dates. Prefer 4-8 bullets.
+
+### Primary sources checked
+
+List only the most important sources the brief depends on.
 
 ### Convergence and table stakes
 
@@ -72,7 +77,12 @@ Include only when it helps the reader scan quickly.
 
 Question being evaluated: How enterprise collaboration vendors handle AI meeting recap workflows for IT-managed deployments.
 
-Current Webex baseline: As of the cited Help Center pages, Webex supports AI-generated meeting summaries for recorded meetings on the Webex Suite meeting platform, with admin enablement in Control Hub and English-language limitations.
+Current Webex baseline:
+- Workload in scope: Meetings
+- Primary Webex reference file used: `references/webex-meetings.md`
+- What Webex appears to support today: AI-generated meeting summaries for recorded meetings on the Webex Suite meeting platform.
+- Important gating or limitations: Admin enablement in Control Hub, recording dependency, English-language limitations.
+- Sources and dates used: Webex Help Center pages checked April 11, 2026.
 
 Convergence and table stakes: Multiple vendors now offer automated recap generation, action-item extraction, and sharable summaries directly in the post-meeting flow. This suggests recap creation itself is nearing table stakes for enterprise collaboration buyers rather than a durable differentiator.
 
