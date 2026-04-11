@@ -15,6 +15,7 @@ This skill helps a PM:
 - identify convergence and likely table stakes
 - spot meaningful divergence versus noisy differences
 - combine PM-supplied internal notes with current public evidence
+- score vendors on a repeatable decision rubric when that adds clarity
 - return a concise decision brief instead of a generic long-form market report
 
 ## Webex-Specific Mode
@@ -50,6 +51,7 @@ That means the skill will:
 
 See:
 
+- [`references/decision-rubric.md`](./references/decision-rubric.md)
 - [`references/gartner-ccaas-notes.md`](./references/gartner-ccaas-notes.md)
 - [`references/gartner-context.md`](./references/gartner-context.md)
 
@@ -101,6 +103,7 @@ See:
 - [`references/source-rules.md`](./references/source-rules.md)
 - [`references/source-map.md`](./references/source-map.md)
 - [`references/analysis-lens.md`](./references/analysis-lens.md)
+- [`references/decision-rubric.md`](./references/decision-rubric.md)
 - [`references/webex-context.md`](./references/webex-context.md)
 - [`references/webex-packaging-and-gating.md`](./references/webex-packaging-and-gating.md)
 - [`references/webex-meetings.md`](./references/webex-meetings.md)
@@ -121,6 +124,7 @@ See:
 │   └── openai.yaml
 └── references/
     ├── analysis-lens.md
+    ├── decision-rubric.md
     ├── gartner-ccaas-notes.md
     ├── gartner-context.md
     ├── output-template.md

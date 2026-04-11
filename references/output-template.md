@@ -42,6 +42,16 @@ Summarize the most decision-relevant observations with dates. Prefer 4-8 bullets
 
 List only the most important sources the brief depends on.
 
+### Rubric snapshot
+
+Use this section only when a scored comparison genuinely helps.
+
+- Dimensions used:
+- Which vendor appears strongest overall:
+- Where Webex is strongest:
+- Where Webex appears behind:
+- Confidence in the scoring:
+
 ### Convergence and table stakes
 
 Explain what multiple competitors appear to do consistently and why that likely represents market expectation.
