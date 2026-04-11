@@ -28,6 +28,13 @@ The goal is to make the skill source-driven instead of memory-driven. Start here
 | Calling and devices | [Use AI Assistant summaries on 9800/8875 (Webex Calling)](https://help.webex.com/en-us/article/jebzsi) | Useful for device-surface differentiation versus vendors without Cisco endpoint reach. |
 | Contact Center | [Enable AI Assistant features in Control Hub for Webex Contact Center](https://help.webex.com/en-us/article/ndezdu5/Enable-AI-Assistant-features-in-Control-Hub-for-Webex-Contact-Center) | Best current anchor for Contact Center AI features, gating, and Control Hub scope. |
 | AI Agent | [Webex AI Agent](https://help.webex.com/webex-ai-agent) | Starting point for autonomous and scripted self-service agent workflows. |
+| Admin surfaces | [Get started with Control Hub](https://help.webex.com/article/nkhozs6/Get-Started-with-Control-Hub) | Best anchor for roles, service assignment, monitoring, troubleshooting, and Control Hub scope. |
+| Devices and workspaces | [Cisco devices for Webex](https://www.webex.com/hardware-as-a-service.html) | Best product-level anchor for device estate, RoomOS, workspace design, and remote device management. |
+| Devices and workspaces | [Add shared devices and services to a workspace](https://help.webex.com/en-us/article/1mqb9cb) | Clarifies the shared-workspace model, device registration, and license or service implications. |
+| Contact center agent assist | [Enable Real-time Assist for Webex Contact Center](https://help.webex.com/article/5bk3yu/Enable-suggested-responses-for-your-Webex-Contact-Center) | Best current anchor for live agent guidance, prerequisites, and queue-skill assignment. |
+| Contact center analytics | [Get started with Topic Analytics](https://help.webex.com/en-us/article/v72wjab) | Clarifies AI analytics scope, role access, add-on requirements, and data thresholds. |
+| Contact center analytics | [Cisco Webex Contact Center Analyzer User Guide](https://help.webex.com/tajemk) | Best anchor for reporting, dashboards, and supervisor or analyst workflows. |
+| Contact center self-service | [Configure Virtual Agent-Voice in Webex Contact Center](https://help.webex.com/en-us/article/n6gaghu) | Useful when the comparison depends on IVR automation, BYO virtual agents, or legacy self-service flows. |
 
 ## Gartner artifact in use
 
@@ -41,9 +48,15 @@ The goal is to make the skill source-driven instead of memory-driven. Start here
 - If the request is about meetings or recap workflows, read `webex-meetings.md`.
 - If the request is about spaces, messages, writing assistance, or knowledge retrieval, read `webex-messaging.md`.
 - If the request is about telephony, call recordings, or device surfaces, read `webex-calling.md`.
+- If the request is about Control Hub, roles, rollout, monitoring, troubleshooting, or workspace administration, read `webex-admin-surfaces.md`.
+- If the request is about phones, rooms, shared spaces, or endpoint-led differentiation, read `webex-devices-context.md`.
 - If the request is about agents, supervisors, queues, routing, or post-call operations, read `webex-contact-center.md`.
-- If the request is about digital or voice self-service agents, read `webex-ai-agent.md`.
+- If the request is specifically about live assistance, read `webex-agent-assist.md`.
+- If the request is specifically about reporting, topic analytics, or WFO, read `webex-supervisor-analytics.md`.
+- If the request is about digital or voice self-service agents, read `webex-ai-agent.md` and `webex-self-service.md`.
 - If the request asks where Cisco has leverage, differentiation room, or a durable right to win, read `webex-right-to-win.md` after the workload file.
+- If freshness or packaging drift could change the recommendation, read `source-refresh-playbook.md` and capture important claims in `evidence-log-template.md`.
+- If the user wants a directional battlecard after evidence is gathered, read `webex-win-loss-patterns.md`.
 - If Gartner is in scope, read `gartner-ccaas-notes.md` and `gartner-context.md` after the workload file, not before it.
 
 ## Maintained competitor profiles
@@ -53,3 +66,6 @@ The goal is to make the skill source-driven instead of memory-driven. Start here
 - Genesys: `competitor-profiles/genesys.md`
 - NICE: `competitor-profiles/nice.md`
 - Five9: `competitor-profiles/five9.md`
+- RingCentral: `competitor-profiles/ringcentral.md`
+- Dialpad: `competitor-profiles/dialpad.md`
+- Salesforce: `competitor-profiles/salesforce.md`

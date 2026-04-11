@@ -17,8 +17,10 @@ This skill helps a PM:
 - combine PM-supplied internal notes with current public evidence
 - start from maintained competitor profiles for recurring Webex battlegrounds
 - surface grounded Cisco or Webex right-to-win themes without turning them into generic platform claims
+- use a refresh playbook and evidence log when the market may have moved
 - score vendors on a repeatable decision rubric when that adds clarity
-- return a concise decision brief instead of a generic long-form market report
+- switch between decision brief, exec brief, battlecard, and gap-analysis outputs
+- return a concise PM-ready output instead of a generic long-form market report
 
 ## Webex-Specific Mode
 
@@ -31,6 +33,7 @@ When Cisco or Webex is in scope, the skill is designed to:
 - distinguish end-user workflow from admin enablement, SKU gating, and language or recording dependencies
 - compare competitors against current Webex reality rather than a stale product impression
 - separate durable Cisco leverage from narrow feature parity
+- drill deeper into admin surfaces, devices, and contact-center subdomains when those are the real battleground
 - translate findings into implications for Cisco and Webex specifically
 
 Start with:
@@ -39,7 +42,7 @@ Start with:
 - [`references/webex-context.md`](./references/webex-context.md)
 - [`references/webex-packaging-and-gating.md`](./references/webex-packaging-and-gating.md)
 
-Then use the workload file that matches the battleground, and `references/webex-right-to-win.md` when the question is about Cisco leverage rather than parity alone.
+Then use the workload file that matches the battleground, [`references/webex-right-to-win.md`](./references/webex-right-to-win.md) when the question is about Cisco leverage rather than parity alone, and the admin, devices, or contact-center deep-dive files when the battleground is narrower than a generic workload comparison.
 
 ## Gartner And Analyst Context
 
@@ -73,7 +76,19 @@ The default deliverable is a compact decision brief with:
 - Cisco right to win when relevant
 - open questions and confidence
 
+Alternate built-in formats now include exec brief, battlecard, and gap analysis templates.
+
 See [`references/output-template.md`](./references/output-template.md).
+
+## Scale And Repeatability
+
+This repository now also includes support for:
+
+- refreshing stale or fast-moving sources with [`references/source-refresh-playbook.md`](./references/source-refresh-playbook.md)
+- keeping a lightweight working trail with [`references/evidence-log-template.md`](./references/evidence-log-template.md)
+- using reusable directional patterns from [`references/webex-win-loss-patterns.md`](./references/webex-win-loss-patterns.md) after evidence is gathered
+- going deeper on Webex admin surfaces, devices, agent assist, supervisor analytics, and self-service workflows
+- covering additional recurring competitors such as RingCentral, Dialpad, and Salesforce
 
 ## How To Use
 
@@ -108,14 +123,25 @@ See:
 - [`references/source-map.md`](./references/source-map.md)
 - [`references/analysis-lens.md`](./references/analysis-lens.md)
 - [`references/decision-rubric.md`](./references/decision-rubric.md)
+- [`references/source-refresh-playbook.md`](./references/source-refresh-playbook.md)
+- [`references/evidence-log-template.md`](./references/evidence-log-template.md)
 - [`references/webex-context.md`](./references/webex-context.md)
 - [`references/webex-packaging-and-gating.md`](./references/webex-packaging-and-gating.md)
 - [`references/webex-right-to-win.md`](./references/webex-right-to-win.md)
+- [`references/webex-win-loss-patterns.md`](./references/webex-win-loss-patterns.md)
 - [`references/webex-meetings.md`](./references/webex-meetings.md)
 - [`references/webex-messaging.md`](./references/webex-messaging.md)
 - [`references/webex-calling.md`](./references/webex-calling.md)
 - [`references/webex-contact-center.md`](./references/webex-contact-center.md)
+- [`references/webex-admin-surfaces.md`](./references/webex-admin-surfaces.md)
+- [`references/webex-devices-context.md`](./references/webex-devices-context.md)
+- [`references/webex-agent-assist.md`](./references/webex-agent-assist.md)
+- [`references/webex-supervisor-analytics.md`](./references/webex-supervisor-analytics.md)
+- [`references/webex-self-service.md`](./references/webex-self-service.md)
 - [`references/webex-ai-agent.md`](./references/webex-ai-agent.md)
+- [`references/output-template-exec-brief.md`](./references/output-template-exec-brief.md)
+- [`references/output-template-battlecard.md`](./references/output-template-battlecard.md)
+- [`references/output-template-gap-analysis.md`](./references/output-template-gap-analysis.md)
 - [`references/competitor-profiles/README.md`](./references/competitor-profiles/README.md)
 - [`references/gartner-ccaas-notes.md`](./references/gartner-ccaas-notes.md)
 - [`references/gartner-context.md`](./references/gartner-context.md)
@@ -131,26 +157,40 @@ See:
 └── references/
     ├── competitor-profiles/
     │   ├── README.md
+    │   ├── dialpad.md
     │   ├── five9.md
     │   ├── genesys.md
     │   ├── microsoft-teams.md
     │   ├── nice.md
+    │   ├── ringcentral.md
+    │   ├── salesforce.md
     │   └── zoom.md
     ├── analysis-lens.md
     ├── decision-rubric.md
+    ├── evidence-log-template.md
     ├── gartner-ccaas-notes.md
     ├── gartner-context.md
     ├── output-template.md
+    ├── output-template-battlecard.md
+    ├── output-template-exec-brief.md
+    ├── output-template-gap-analysis.md
     ├── source-map.md
+    ├── source-refresh-playbook.md
     ├── source-rules.md
+    ├── webex-admin-surfaces.md
+    ├── webex-agent-assist.md
     ├── webex-ai-agent.md
     ├── webex-calling.md
     ├── webex-contact-center.md
     ├── webex-context.md
+    ├── webex-devices-context.md
+    ├── webex-meetings.md
+    ├── webex-messaging.md
     ├── webex-packaging-and-gating.md
     ├── webex-right-to-win.md
-    ├── webex-meetings.md
-    └── webex-messaging.md
+    ├── webex-self-service.md
+    ├── webex-supervisor-analytics.md
+    └── webex-win-loss-patterns.md
 ```
 
 ## Installation Notes

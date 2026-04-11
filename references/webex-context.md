@@ -19,6 +19,8 @@ Read the file that best matches the question:
 - `webex-meetings.md` for meeting recap, chapters, action items, and recorded-meeting workflows.
 - `webex-messaging.md` for spaces, rewriting, summaries, conversational retrieval, and messaging controls.
 - `webex-calling.md` for telephony, recordings, summaries, and device-level AI surfaces.
+- `webex-admin-surfaces.md` for Control Hub, governance, service assignment, troubleshooting, and rollout discipline.
+- `webex-devices-context.md` for room systems, desk phones, shared workspaces, and endpoint-led differentiation.
 - `webex-contact-center.md` for agent, supervisor, analyst, queue, routing, transcription, and post-call operations.
 - `webex-ai-agent.md` for autonomous or scripted self-service voice and digital agents.
 
@@ -42,11 +44,30 @@ The Webex AI overview page groups Cisco AI Assistant and Webex AI Agent across W
 - Does Cisco have leverage because of Control Hub, telephony, device estate, enterprise governance, or cross-workload continuity?
 - Are we evaluating customer experience operations, collaboration, or AI self-service? The answer changes the competitor set materially.
 
+## Contact Center deep-dive router
+
+If the battleground is narrower than general CCaaS, also read:
+
+- `webex-agent-assist.md`
+- `webex-supervisor-analytics.md`
+- `webex-self-service.md`
+
 ## Cisco leverage router
 
 If the user is asking where Cisco has durable leverage, read:
 
 - `webex-right-to-win.md`
+
+## Research hygiene router
+
+If source freshness or multi-vendor traceability matters, read:
+
+- `source-refresh-playbook.md`
+- `evidence-log-template.md`
+
+If the user wants a directional battlecard after evidence is grounded, read:
+
+- `webex-win-loss-patterns.md`
 
 ## Competitor profile router
 
@@ -57,6 +78,9 @@ If the user names one of these competitors, read the maintained profile after th
 - `competitor-profiles/genesys.md`
 - `competitor-profiles/nice.md`
 - `competitor-profiles/five9.md`
+- `competitor-profiles/ringcentral.md`
+- `competitor-profiles/dialpad.md`
+- `competitor-profiles/salesforce.md`
 
 ## Guardrail
 

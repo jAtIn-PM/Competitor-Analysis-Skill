@@ -2,6 +2,14 @@
 
 Use this as the default deliverable unless the user asks for a different format.
 
+If the user wants a different shape, use one of these instead:
+
+- `output-template-exec-brief.md`
+- `output-template-battlecard.md`
+- `output-template-gap-analysis.md`
+
+If the analysis needs a working research appendix, use `evidence-log-template.md` as a support artifact rather than stuffing the final answer with citations.
+
 ## Decision brief
 
 ### Question being evaluated
